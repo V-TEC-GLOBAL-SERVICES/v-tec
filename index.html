@@ -1,210 +1,583 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-AO">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>V-TEC | Tecnologia com propósito</title>
-<meta name="description" content="A V-TEC é uma startup tecnológica dedicada ao desenvolvimento e comercialização de soluções digitais próprias.">
-<link rel="icon" href="src/favicon/favicon.png" type="image/png">
-<link rel="preload" as="image" href="src/imagens/hero/hero-institucional.webp">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="src/css/estilos.css">
-</head>
-<body>
-<a class="link-saltar-conteudo" href="#conteudo-principal">Saltar para o conteúdo</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>V-TEC | Tecnologia com propósito</title>
+    <meta
+      name="description"
+      content="A V-TEC é uma startup tecnológica dedicada ao desenvolvimento e comercialização de soluções digitais próprias."
+    />
+    <link rel="icon" href="src/favicon/favicon.png" type="image/png" />
+    <link
+      rel="preload"
+      as="image"
+      href="src/imagens/hero/hero-institucional.webp"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="src/css/estilos.css" />
+  </head>
+  <body>
+    <a class="link-saltar-conteudo" href="#conteudo-principal"
+      >Saltar para o conteúdo</a
+    >
 
-<header class="cabecalho" id="cabecalho">
-  <div class="cabecalho__interior">
-    <a class="marca" href="#inicio" aria-label="V-TEC, ir para o início">
-      <img src="src/imagens/logo-vtec/simbolo-vtec.webp" alt="" width="44" height="44">
-      <span class="marca__texto">V-TEC</span>
-    </a>
-    <button class="menu-hamburguer" id="botaoMenuHamburguer" aria-expanded="false" aria-controls="navegacaoPrincipal" aria-label="Abrir menu">
-      <span></span><span></span><span></span>
-    </button>
-    <nav class="navegacao-principal" id="navegacaoPrincipal" aria-label="Navegação principal">
-      <ul class="menu">
-        <li class="menu__item"><a class="menu__link" href="#inicio">Início</a></li>
-        <li class="menu__item menu__item--submenu">
-          <a class="menu__link" href="#sobre-nos">Sobre nós</a>
-          <button class="menu__abrir-submenu" aria-expanded="false" aria-label="Abrir submenu Sobre nós"></button>
-          <ul class="submenu">
-            <li><a href="#quem-somos">Quem somos</a></li>
-            <li><a href="#proposito">Propósito</a></li>
-            <li><a href="#missao">Missão</a></li>
-            <li><a href="#visao">Visão</a></li>
-            <li><a href="#valores">Valores</a></li>
-            <li><a href="#nossa-historia">Nossa história</a></li>
-            <li><a href="#cultura">Cultura</a></li>
+    <header class="cabecalho" id="cabecalho">
+      <div class="cabecalho__interior">
+        <a class="marca" href="#inicio" aria-label="V-TEC, ir para o início">
+          <img
+            src="src/imagens/logo-vtec/simbolo-vtec.webp"
+            alt="Símbolo da V-TEC"
+            width="44"
+            height="44"
+          />
+          <span class="marca__texto">V-TEC</span>
+        </a>
+        <button
+          class="menu-hamburguer"
+          id="botaoMenuHamburguer"
+          aria-expanded="false"
+          aria-controls="navegacaoPrincipal"
+          aria-label="Abrir menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav
+          class="navegacao-principal"
+          id="navegacaoPrincipal"
+          aria-label="Navegação principal"
+        >
+          <ul class="menu">
+            <li class="menu__item">
+              <a class="menu__link" href="#inicio">Início</a>
+            </li>
+            <li class="menu__item menu__item--submenu">
+              <a class="menu__link" href="#sobre-nos">Sobre nós</a>
+              <button
+                class="menu__abrir-submenu"
+                aria-expanded="false"
+                aria-label="Abrir submenu Sobre nós"
+              ></button>
+              <ul class="submenu">
+                <li><a href="#quem-somos">Quem somos</a></li>
+                <li><a href="#proposito">Propósito</a></li>
+                <li><a href="#missao">Missão</a></li>
+                <li><a href="#visao">Visão</a></li>
+                <li><a href="#valores">Valores</a></li>
+                <li><a href="#nossa-historia">Nossa história</a></li>
+                <li><a href="#cultura">Cultura</a></li>
+              </ul>
+            </li>
+            <li class="menu__item menu__item--submenu">
+              <a class="menu__link" href="#solucoes">Soluções</a>
+              <button
+                class="menu__abrir-submenu"
+                aria-expanded="false"
+                aria-label="Abrir submenu Soluções"
+              ></button>
+              <ul class="submenu">
+                <li><a href="fluxo.html">V-TEC Fluxo</a></li>
+              </ul>
+            </li>
+            <li class="menu__item menu__item--submenu">
+              <a class="menu__link" href="#sectores">Sectores</a>
+              <button
+                class="menu__abrir-submenu"
+                aria-expanded="false"
+                aria-label="Abrir submenu Sectores"
+              ></button>
+              <ul class="submenu">
+                <li><a href="#comercio-e-servicos">Comércio e Serviços</a></li>
+                <li>
+                  <a href="#hotelaria-e-restauracao">Hotelaria e Restauração</a>
+                </li>
+              </ul>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="#contactos">Contactos</a>
+            </li>
           </ul>
-        </li>
-        <li class="menu__item menu__item--submenu">
-          <a class="menu__link" href="#solucoes">Soluções</a>
-          <button class="menu__abrir-submenu" aria-expanded="false" aria-label="Abrir submenu Soluções"></button>
-          <ul class="submenu">
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo-principal">
+      <section
+        class="hero-principal"
+        id="inicio"
+        aria-roledescription="carrossel"
+        aria-label="Destaques da V-TEC"
+      >
+        <article
+          class="hero-slide hero-slide--ativo hero-slide--institucional"
+          aria-roledescription="slide"
+          aria-label="1 de 3"
+        >
+          <img
+            class="hero-slide__fundo"
+            src="src/imagens/hero/hero-institucional.webp"
+            alt="Símbolo da V-TEC em tons de verde"
+            width="1672"
+            height="941"
+            fetchpriority="high"
+          />
+          <div class="conteudo-hero conteudo-hero--sobre-claro">
+            <h1 class="conteudo-hero__titulo">Tecnologia com propósito.</h1>
+            <p class="conteudo-hero__descricao">
+              Desenvolvemos soluções digitais próprias para responder a
+              necessidades reais e aproximar a tecnologia das pessoas e
+              organizações.
+            </p>
+            <a class="botao-principal" href="#sobre-nos">Conheça a V-TEC</a>
+          </div>
+        </article>
+
+        <article
+          class="hero-slide hero-slide--apresentacao"
+          aria-roledescription="slide"
+          aria-label="2 de 3"
+          aria-hidden="true"
+        >
+          <div class="conteudo-hero">
+            <h2 class="conteudo-hero__titulo">Conheça a V-TEC.</h2>
+            <p class="conteudo-hero__descricao">
+              A V-TEC é uma startup tecnológica dedicada ao desenvolvimento e
+              comercialização de soluções digitais próprias, concebidas para
+              responder a necessidades reais de empresas e negócios.
+            </p>
+            <a class="botao-principal" href="#sobre-nos">Conheça-nos melhor</a>
+          </div>
+        </article>
+
+        <article
+          class="hero-slide hero-slide--fluxo"
+          aria-roledescription="slide"
+          aria-label="3 de 3"
+          aria-hidden="true"
+        >
+          <a
+            class="hero-slide__ligacao"
+            href="fluxo.html"
+            aria-label="Conhecer o V-TEC Fluxo"
+            ><picture
+              ><source
+                media="(max-width: 600px)"
+                srcset="src/imagens/hero/publicidade-fluxo-mobile.webp"
+                width="941"
+                height="1672" />
+              <img
+                class="hero-slide__fundo"
+                src="src/imagens/hero/publicidade-fluxo.webp"
+                alt="Publicidade do V-TEC Fluxo: venda e atenda os seus clientes pelo WhatsApp"
+                width="1672"
+                height="941"
+                decoding="async" /></picture
+          ></a>
+        </article>
+
+        <div class="hero-controles">
+          <button
+            class="hero-seta"
+            id="botaoSlideAnterior"
+            aria-label="Slide anterior"
+          >
+            &#8249;
+          </button>
+          <div
+            class="hero-indicadores"
+            id="indicadoresHero"
+            role="group"
+            aria-label="Escolher slide"
+          ></div>
+          <button
+            class="hero-seta"
+            id="botaoSlideSeguinte"
+            aria-label="Slide seguinte"
+          >
+            &#8250;
+          </button>
+          <button
+            class="hero-pausa"
+            id="botaoPausarCarrossel"
+            aria-label="Pausar apresentação automática"
+          >
+            Pausar
+          </button>
+        </div>
+      </section>
+
+      <section
+        class="secao secao-sobre-nos"
+        id="sobre-nos"
+        aria-labelledby="titulo-sobre-nos"
+      >
+        <div class="contentor">
+          <h2 class="secao__titulo" id="titulo-sobre-nos">Sobre nós</h2>
+          <div class="quem-somos" id="quem-somos" data-revelar="cima">
+            <h3>Quem somos</h3>
+            <div>
+              <p class="texto-destaque">
+                A V-TEC é uma startup tecnológica dedicada ao desenvolvimento e
+                comercialização de soluções digitais próprias.
+              </p>
+              <p>
+                Acreditamos que a tecnologia deve ter uma finalidade clara:
+                simplificar processos, melhorar operações e criar novas
+                oportunidades de crescimento para empresas e negócios.
+              </p>
+            </div>
+          </div>
+          <div class="tres-pilares">
+            <article id="proposito" data-revelar="cima">
+              <h3>Propósito</h3>
+              <p>
+                Colocar a tecnologia ao serviço das pessoas e das organizações,
+                transformando desafios em oportunidades através de soluções
+                práticas e inovadoras.
+              </p>
+            </article>
+            <article
+              id="missao"
+              data-revelar="cima"
+              style="--atraso-revelacao: 120ms"
+            >
+              <h3>Missão</h3>
+              <p>
+                Desenvolver e disponibilizar soluções tecnológicas que
+                contribuam para a modernização das empresas, a optimização dos
+                seus processos e a melhoria da sua capacidade operacional.
+              </p>
+            </article>
+            <article
+              id="visao"
+              data-revelar="cima"
+              style="--atraso-revelacao: 240ms"
+            >
+              <h3>Visão</h3>
+              <p>
+                Ser uma referência na criação e implementação de soluções
+                tecnológicas capazes de impulsionar a transformação digital e o
+                desenvolvimento empresarial.
+              </p>
+            </article>
+          </div>
+          <div class="valores" id="valores" data-revelar="cima">
+            <h3>Valores</h3>
+            <dl class="valores__lista">
+              <div>
+                <dt>Inovação</dt>
+                <dd>
+                  Procurar novas formas de resolver problemas através da
+                  tecnologia.
+                </dd>
+              </div>
+              <div>
+                <dt>Compromisso</dt>
+                <dd>
+                  Trabalhar com responsabilidade e dedicação na resposta às
+                  necessidades dos clientes.
+                </dd>
+              </div>
+              <div>
+                <dt>Integridade</dt>
+                <dd>Actuar com transparência, ética e respeito.</dd>
+              </div>
+              <div>
+                <dt>Excelência</dt>
+                <dd>
+                  Procurar qualidade e melhoria contínua nas soluções
+                  disponibilizadas.
+                </dd>
+              </div>
+              <div>
+                <dt>Colaboração</dt>
+                <dd>
+                  Valorizar o trabalho conjunto e as relações profissionais
+                  duradouras.
+                </dd>
+              </div>
+              <div>
+                <dt>Responsabilidade</dt>
+                <dd>
+                  Desenvolver soluções considerando o seu impacto nas
+                  organizações e na sociedade.
+                </dd>
+              </div>
+            </dl>
+          </div>
+          <div class="historia-cultura">
+            <article id="nossa-historia" data-revelar="lado">
+              <h3>Nossa história</h3>
+              <p>
+                A história institucional da V-TEC será apresentada aqui assim
+                que a empresa confirmar os factos que pretende partilhar.
+              </p>
+              <p class="nota-provisoria">Conteúdo provisório, a validar.</p>
+            </article>
+            <article
+              id="cultura"
+              data-revelar="lado"
+              style="--atraso-revelacao: 150ms"
+            >
+              <h3>Cultura</h3>
+              <p>
+                Acreditamos numa cultura de colaboração, aprendizagem e inovação
+                contínua. A nossa abordagem assenta na responsabilidade, na
+                criatividade e na procura constante de melhores formas de fazer.
+              </p>
+              <p class="nota-provisoria">Conteúdo provisório, a validar.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="secao secao-solucoes"
+        id="solucoes"
+        aria-labelledby="titulo-solucoes"
+      >
+        <div class="contentor solucoes__grelha">
+          <div data-revelar="cima">
+            <h2 class="secao__titulo" id="titulo-solucoes">
+              As nossas soluções
+            </h2>
+            <p>
+              Desenvolvemos soluções digitais próprias para responder a
+              necessidades reais, simplificar processos e aproximar a tecnologia
+              das operações das empresas.
+            </p>
+          </div>
+          <article
+            class="destaque-fluxo"
+            data-revelar="cima"
+            style="--atraso-revelacao: 150ms"
+          >
+            <img
+              class="destaque-fluxo__imagem"
+              src="src/imagens/hero/publicidade-fluxo.webp"
+              alt="Publicidade do V-TEC Fluxo com conversa de WhatsApp num telemóvel"
+              width="1672"
+              height="941"
+              loading="lazy"
+              decoding="async"
+            />
+            <h3>V-TEC Fluxo</h3>
+            <p>
+              Uma solução de vendas e atendimento automatizado através do
+              WhatsApp, concebida para ajudar negócios a organizar encomendas e
+              aproximar-se dos seus clientes.
+            </p>
+            <a class="botao-principal" href="fluxo.html"
+              >Conhecer o V-TEC Fluxo</a
+            >
+          </article>
+        </div>
+      </section>
+
+      <section
+        class="secao secao-sectores"
+        id="sectores"
+        aria-labelledby="titulo-sectores"
+      >
+        <div class="contentor">
+          <h2 class="secao__titulo" id="titulo-sectores">Sectores</h2>
+          <p class="secao__introducao">
+            Mercados que a V-TEC pretende abranger com as suas soluções.
+          </p>
+          <article class="sector" id="comercio-e-servicos" data-revelar="lado">
+            <div class="sector__texto">
+              <h3>Comércio e Serviços</h3>
+              <p>
+                Este sector enfrenta desafios na gestão de operações, na
+                organização da informação, no atendimento ao cliente e na
+                optimização de processos.
+              </p>
+              <p>
+                A tecnologia pode simplificar tarefas e apoiar a tomada de
+                decisões. A V-TEC pretende explorar oportunidades de aplicação
+                tecnológica neste mercado.
+              </p>
+            </div>
+            <div
+              class="sector__fundo sector__fundo--comercio"
+              aria-hidden="true"
+            ></div>
+          </article>
+          <article
+            class="sector sector--invertido"
+            id="hotelaria-e-restauracao"
+            data-revelar="lado"
+          >
+            <div class="sector__texto">
+              <h3>Hotelaria e Restauração</h3>
+              <p>
+                A hotelaria e a restauração dependem de processos organizados,
+                comunicação eficiente e capacidade de resposta às necessidades
+                dos clientes.
+              </p>
+              <p>
+                A tecnologia pode melhorar a gestão de pedidos e tornar o
+                atendimento mais eficiente. A V-TEC pretende explorar
+                oportunidades de transformação digital neste sector.
+              </p>
+            </div>
+            <div
+              class="sector__fundo sector__fundo--hotelaria"
+              aria-hidden="true"
+            ></div>
+          </article>
+        </div>
+      </section>
+
+      <section
+        class="secao secao-contactos"
+        id="contactos"
+        aria-labelledby="titulo-contactos"
+      >
+        <div class="contentor contactos__grelha">
+          <div data-revelar="cima">
+            <h2 class="secao__titulo" id="titulo-contactos">
+              Vamos construir algo juntos?
+            </h2>
+            <p>
+              Tem um desafio tecnológico ou procura soluções para melhorar as
+              operações da sua empresa? Entre em contacto com a V-TEC.
+            </p>
+            <ul class="lista-contactos">
+              <li>
+                <strong>Telefone / WhatsApp</strong>
+                <span>+244 923 000 000</span>
+              </li>
+              <li>
+                <strong>E-mail</strong>
+                <a href="mailto:contacto@v-tec.ao">contacto@v-tec.ao</a>
+              </li>
+              <li><strong>Localização</strong> <span>Luanda, Angola</span></li>
+              <li>
+                <strong>Horário</strong>
+                <span>Dias úteis, horário comercial</span>
+              </li>
+              <li>
+                <strong>Redes sociais</strong>
+                <span
+                  ><a href="#contactos" aria-disabled="true">Instagram</a>,
+                  <a href="#contactos" aria-disabled="true">LinkedIn</a>,
+                  <a href="#contactos" aria-disabled="true">Facebook</a></span
+                >
+              </li>
+            </ul>
+            <p class="nota-provisoria">
+              Contactos provisórios, a substituir pelos oficiais.
+            </p>
+          </div>
+          <form
+            class="formulario-contactos"
+            id="formularioContactos"
+            novalidate
+            data-revelar="cima"
+            style="--atraso-revelacao: 150ms"
+          >
+            <div class="campo">
+              <label for="campoNome">Nome completo</label
+              ><input
+                id="campoNome"
+                name="nome"
+                type="text"
+                autocomplete="name"
+                required
+              /><span class="campo__erro" aria-live="polite"></span>
+            </div>
+            <div class="campo">
+              <label for="campoEmail">E-mail</label
+              ><input
+                id="campoEmail"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+              /><span class="campo__erro" aria-live="polite"></span>
+            </div>
+            <div class="campo">
+              <label for="campoTelefone">Telefone (opcional)</label
+              ><input
+                id="campoTelefone"
+                name="telefone"
+                type="tel"
+                autocomplete="tel"
+              /><span class="campo__erro" aria-live="polite"></span>
+            </div>
+            <div class="campo">
+              <label for="campoAssunto">Assunto</label
+              ><input
+                id="campoAssunto"
+                name="assunto"
+                type="text"
+                required
+              /><span class="campo__erro" aria-live="polite"></span>
+            </div>
+            <div class="campo">
+              <label for="campoMensagem">Mensagem</label
+              ><textarea
+                id="campoMensagem"
+                name="mensagem"
+                rows="5"
+                required
+              ></textarea
+              ><span class="campo__erro" aria-live="polite"></span>
+            </div>
+            <button class="botao-principal" type="submit">
+              Enviar mensagem
+            </button>
+            <p
+              class="formulario__estado"
+              id="estadoFormulario"
+              role="status"
+            ></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <div class="contentor rodape__grelha">
+        <div>
+          <a class="marca marca--rodape" href="#inicio"
+            ><img
+              src="src/imagens/logo-vtec/simbolo-vtec.webp"
+              alt=""
+              width="40"
+              height="40"
+              loading="lazy"
+            /><span class="marca__texto">V-TEC</span></a
+          >
+          <p>Startup tecnológica dedicada a soluções digitais próprias.</p>
+        </div>
+        <nav aria-label="Rodapé">
+          <ul>
+            <li><a href="#sobre-nos">Sobre nós</a></li>
+            <li><a href="#solucoes">Soluções</a></li>
             <li><a href="fluxo.html">V-TEC Fluxo</a></li>
+            <li><a href="#sectores">Sectores</a></li>
+            <li><a href="#contactos">Contactos</a></li>
           </ul>
-        </li>
-        <li class="menu__item menu__item--submenu">
-          <a class="menu__link" href="#sectores">Sectores</a>
-          <button class="menu__abrir-submenu" aria-expanded="false" aria-label="Abrir submenu Sectores"></button>
-          <ul class="submenu">
-            <li><a href="#comercio-e-servicos">Comércio e Serviços</a></li>
-            <li><a href="#hotelaria-e-restauracao">Hotelaria e Restauração</a></li>
-          </ul>
-        </li>
-        <li class="menu__item"><a class="menu__link" href="#contactos">Contactos</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
-
-<main id="conteudo-principal">
-
-<section class="hero-principal" id="inicio" aria-roledescription="carrossel" aria-label="Destaques da V-TEC">
-  <article class="hero-slide hero-slide--ativo hero-slide--institucional" aria-roledescription="slide" aria-label="1 de 3">
-    <img class="hero-slide__fundo" src="src/imagens/hero/hero-institucional.webp" alt="Símbolo da V-TEC em tons de verde" width="1672" height="941" fetchpriority="high">
-    <div class="conteudo-hero conteudo-hero--sobre-claro">
-      <h1 class="conteudo-hero__titulo">Tecnologia com propósito.</h1>
-      <p class="conteudo-hero__descricao">Desenvolvemos soluções digitais próprias para responder a necessidades reais e aproximar a tecnologia das pessoas e organizações.</p>
-      <a class="botao-principal" href="#sobre-nos">Conheça a V-TEC</a>
-    </div>
-  </article>
-
-  <article class="hero-slide hero-slide--apresentacao" aria-roledescription="slide" aria-label="2 de 3" aria-hidden="true">
-    <div class="conteudo-hero">
-      <h2 class="conteudo-hero__titulo">Conheça a V-TEC.</h2>
-      <p class="conteudo-hero__descricao">A V-TEC é uma startup tecnológica dedicada ao desenvolvimento e comercialização de soluções digitais próprias, concebidas para responder a necessidades reais de empresas e negócios.</p>
-      <a class="botao-principal" href="#sobre-nos">Conheça-nos melhor</a>
-    </div>
-  </article>
-
-  <article class="hero-slide hero-slide--fluxo" aria-roledescription="slide" aria-label="3 de 3" aria-hidden="true">
-    <a class="hero-slide__ligacao" href="fluxo.html" aria-label="Conhecer o V-TEC Fluxo"><picture><source media="(max-width: 600px)" srcset="src/imagens/hero/publicidade-fluxo-mobile.webp" width="941" height="1672"><img class="hero-slide__fundo" src="src/imagens/hero/publicidade-fluxo.webp" alt="Publicidade do V-TEC Fluxo: venda e atenda os seus clientes pelo WhatsApp" width="1672" height="941" decoding="async"></picture></a>
-  </article>
-
-  <div class="hero-controles">
-    <button class="hero-seta" id="botaoSlideAnterior" aria-label="Slide anterior">&#8249;</button>
-    <div class="hero-indicadores" id="indicadoresHero" role="group" aria-label="Escolher slide"></div>
-    <button class="hero-seta" id="botaoSlideSeguinte" aria-label="Slide seguinte">&#8250;</button>
-    <button class="hero-pausa" id="botaoPausarCarrossel" aria-label="Pausar apresentação automática">Pausar</button>
-  </div>
-</section>
-
-<section class="secao secao-sobre-nos" id="sobre-nos" aria-labelledby="titulo-sobre-nos">
-  <div class="contentor">
-    <h2 class="secao__titulo" id="titulo-sobre-nos">Sobre nós</h2>
-    <div class="quem-somos" id="quem-somos" data-revelar="cima">
-      <h3>Quem somos</h3>
-      <div>
-        <p class="texto-destaque">A V-TEC é uma startup tecnológica dedicada ao desenvolvimento e comercialização de soluções digitais próprias.</p>
-        <p>Acreditamos que a tecnologia deve ter uma finalidade clara: simplificar processos, melhorar operações e criar novas oportunidades de crescimento para empresas e negócios.</p>
+        </nav>
+        <div>
+          <p>+244 923 000 000</p>
+          <p>contacto@v-tec.ao</p>
+          <p>Luanda, Angola</p>
+        </div>
       </div>
-    </div>
-    <div class="tres-pilares">
-      <article id="proposito" data-revelar="cima"><h3>Propósito</h3><p>Colocar a tecnologia ao serviço das pessoas e das organizações, transformando desafios em oportunidades através de soluções práticas e inovadoras.</p></article>
-      <article id="missao" data-revelar="cima" style="--atraso-revelacao:120ms"><h3>Missão</h3><p>Desenvolver e disponibilizar soluções tecnológicas que contribuam para a modernização das empresas, a optimização dos seus processos e a melhoria da sua capacidade operacional.</p></article>
-      <article id="visao" data-revelar="cima" style="--atraso-revelacao:240ms"><h3>Visão</h3><p>Ser uma referência na criação e implementação de soluções tecnológicas capazes de impulsionar a transformação digital e o desenvolvimento empresarial.</p></article>
-    </div>
-    <div class="valores" id="valores" data-revelar="cima">
-      <h3>Valores</h3>
-      <dl class="valores__lista">
-        <div><dt>Inovação</dt><dd>Procurar novas formas de resolver problemas através da tecnologia.</dd></div>
-        <div><dt>Compromisso</dt><dd>Trabalhar com responsabilidade e dedicação na resposta às necessidades dos clientes.</dd></div>
-        <div><dt>Integridade</dt><dd>Actuar com transparência, ética e respeito.</dd></div>
-        <div><dt>Excelência</dt><dd>Procurar qualidade e melhoria contínua nas soluções disponibilizadas.</dd></div>
-        <div><dt>Colaboração</dt><dd>Valorizar o trabalho conjunto e as relações profissionais duradouras.</dd></div>
-        <div><dt>Responsabilidade</dt><dd>Desenvolver soluções considerando o seu impacto nas organizações e na sociedade.</dd></div>
-      </dl>
-    </div>
-    <div class="historia-cultura">
-      <article id="nossa-historia" data-revelar="lado"><h3>Nossa história</h3><p>A história institucional da V-TEC será apresentada aqui assim que a empresa confirmar os factos que pretende partilhar.</p><p class="nota-provisoria">Conteúdo provisório, a validar.</p></article>
-      <article id="cultura" data-revelar="lado" style="--atraso-revelacao:150ms"><h3>Cultura</h3><p>Acreditamos numa cultura de colaboração, aprendizagem e inovação contínua. A nossa abordagem assenta na responsabilidade, na criatividade e na procura constante de melhores formas de fazer.</p><p class="nota-provisoria">Conteúdo provisório, a validar.</p></article>
-    </div>
-  </div>
-</section>
+      <p class="rodape__direitos">
+        &copy; <span id="anoAtual">2026</span> V-TEC. Todos os direitos
+        reservados.
+      </p>
+    </footer>
 
-<section class="secao secao-solucoes" id="solucoes" aria-labelledby="titulo-solucoes">
-  <div class="contentor solucoes__grelha">
-    <div data-revelar="cima">
-      <h2 class="secao__titulo" id="titulo-solucoes">As nossas soluções</h2>
-      <p>Desenvolvemos soluções digitais próprias para responder a necessidades reais, simplificar processos e aproximar a tecnologia das operações das empresas.</p>
-    </div>
-    <article class="destaque-fluxo" data-revelar="cima" style="--atraso-revelacao:150ms">
-      <img class="destaque-fluxo__imagem" src="src/imagens/hero/publicidade-fluxo.webp" alt="Publicidade do V-TEC Fluxo com conversa de WhatsApp num telemóvel" width="1672" height="941" loading="lazy" decoding="async">
-          <h3>V-TEC Fluxo</h3>
-      <p>Uma solução de vendas e atendimento automatizado através do WhatsApp, concebida para ajudar negócios a organizar encomendas e aproximar-se dos seus clientes.</p>
-      <a class="botao-principal" href="fluxo.html">Conhecer o V-TEC Fluxo</a>
-    </article>
-  </div>
-</section>
-
-<section class="secao secao-sectores" id="sectores" aria-labelledby="titulo-sectores">
-  <div class="contentor">
-    <h2 class="secao__titulo" id="titulo-sectores">Sectores</h2>
-    <p class="secao__introducao">Mercados que a V-TEC pretende abranger com as suas soluções.</p>
-    <article class="sector" id="comercio-e-servicos" data-revelar="lado">
-      <div class="sector__texto">
-        <h3>Comércio e Serviços</h3>
-        <p>Este sector enfrenta desafios na gestão de operações, na organização da informação, no atendimento ao cliente e na optimização de processos.</p>
-        <p>A tecnologia pode simplificar tarefas e apoiar a tomada de decisões. A V-TEC pretende explorar oportunidades de aplicação tecnológica neste mercado.</p>
-      </div>
-      <div class="sector__fundo sector__fundo--comercio" aria-hidden="true"></div>
-    </article>
-    <article class="sector sector--invertido" id="hotelaria-e-restauracao" data-revelar="lado">
-      <div class="sector__texto">
-        <h3>Hotelaria e Restauração</h3>
-        <p>A hotelaria e a restauração dependem de processos organizados, comunicação eficiente e capacidade de resposta às necessidades dos clientes.</p>
-        <p>A tecnologia pode melhorar a gestão de pedidos e tornar o atendimento mais eficiente. A V-TEC pretende explorar oportunidades de transformação digital neste sector.</p>
-      </div>
-      <div class="sector__fundo sector__fundo--hotelaria" aria-hidden="true"></div>
-    </article>
-  </div>
-</section>
-
-<section class="secao secao-contactos" id="contactos" aria-labelledby="titulo-contactos">
-  <div class="contentor contactos__grelha">
-    <div data-revelar="cima">
-      <h2 class="secao__titulo" id="titulo-contactos">Vamos construir algo juntos?</h2>
-      <p>Tem um desafio tecnológico ou procura soluções para melhorar as operações da sua empresa? Entre em contacto com a V-TEC.</p>
-      <ul class="lista-contactos">
-        <li><strong>Telefone / WhatsApp</strong> <span>+244 923 000 000</span></li>
-        <li><strong>E-mail</strong> <a href="mailto:contacto@v-tec.ao">contacto@v-tec.ao</a></li>
-        <li><strong>Localização</strong> <span>Luanda, Angola</span></li>
-        <li><strong>Horário</strong> <span>Dias úteis, horário comercial</span></li>
-        <li><strong>Redes sociais</strong> <span><a href="#contactos" aria-disabled="true">Instagram</a>, <a href="#contactos" aria-disabled="true">LinkedIn</a>, <a href="#contactos" aria-disabled="true">Facebook</a></span></li>
-      </ul>
-      <p class="nota-provisoria">Contactos provisórios, a substituir pelos oficiais.</p>
-    </div>
-    <form class="formulario-contactos" id="formularioContactos" novalidate data-revelar="cima" style="--atraso-revelacao:150ms">
-      <div class="campo"><label for="campoNome">Nome completo</label><input id="campoNome" name="nome" type="text" autocomplete="name" required><span class="campo__erro" aria-live="polite"></span></div>
-      <div class="campo"><label for="campoEmail">E-mail</label><input id="campoEmail" name="email" type="email" autocomplete="email" required><span class="campo__erro" aria-live="polite"></span></div>
-      <div class="campo"><label for="campoTelefone">Telefone (opcional)</label><input id="campoTelefone" name="telefone" type="tel" autocomplete="tel"><span class="campo__erro" aria-live="polite"></span></div>
-      <div class="campo"><label for="campoAssunto">Assunto</label><input id="campoAssunto" name="assunto" type="text" required><span class="campo__erro" aria-live="polite"></span></div>
-      <div class="campo"><label for="campoMensagem">Mensagem</label><textarea id="campoMensagem" name="mensagem" rows="5" required></textarea><span class="campo__erro" aria-live="polite"></span></div>
-      <button class="botao-principal" type="submit">Enviar mensagem</button>
-      <p class="formulario__estado" id="estadoFormulario" role="status"></p>
-    </form>
-  </div>
-</section>
-</main>
-
-<footer class="rodape">
-  <div class="contentor rodape__grelha">
-    <div>
-      <a class="marca marca--rodape" href="#inicio"><img src="src/imagens/logo-vtec/simbolo-vtec.webp" alt="" width="40" height="40" loading="lazy"><span class="marca__texto">V-TEC</span></a>
-      <p>Startup tecnológica dedicada a soluções digitais próprias.</p>
-    </div>
-    <nav aria-label="Rodapé"><ul>
-      <li><a href="#sobre-nos">Sobre nós</a></li><li><a href="#solucoes">Soluções</a></li><li><a href="fluxo.html">V-TEC Fluxo</a></li><li><a href="#sectores">Sectores</a></li><li><a href="#contactos">Contactos</a></li>
-    </ul></nav>
-    <div><p>+244 923 000 000</p><p>contacto@v-tec.ao</p><p>Luanda, Angola</p></div>
-  </div>
-  <p class="rodape__direitos">&copy; <span id="anoAtual">2026</span> V-TEC. Todos os direitos reservados.</p>
-</footer>
-
-<script src="src/js/script.js" defer></script>
-</body>
+    <script src="src/js/script.js" defer></script>
+  </body>
 </html>

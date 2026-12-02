@@ -1,6 +1,8 @@
 /* V-TEC — comportamento do site institucional (JavaScript puro) */
 
-const prefereMovimentoReduzido = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const prefereMovimentoReduzido = window.matchMedia(
+  "(prefers-reduced-motion: reduce)",
+).matches;
 const larguraMaximaMenuMobile = window.matchMedia("(max-width: 960px)");
 
 /* ===== Navegação ===== */
@@ -12,11 +14,16 @@ function inicializarNavegacao() {
   function definirMenuMobileAberto(aberto) {
     navegacaoPrincipal.classList.toggle("navegacao-principal--aberta", aberto);
     botaoMenuHamburguer.setAttribute("aria-expanded", String(aberto));
-    botaoMenuHamburguer.setAttribute("aria-label", aberto ? "Fechar menu" : "Abrir menu");
+    botaoMenuHamburguer.setAttribute(
+      "aria-label",
+      aberto ? "Fechar menu" : "Abrir menu",
+    );
   }
 
   botaoMenuHamburguer.addEventListener("click", () => {
-    definirMenuMobileAberto(!navegacaoPrincipal.classList.contains("navegacao-principal--aberta"));
+    definirMenuMobileAberto(
+      !navegacaoPrincipal.classList.contains("navegacao-principal--aberta"),
+    );
   });
 
   // Fecha o menu mobile ao seleccionar qualquer ligação
@@ -27,7 +34,9 @@ function inicializarNavegacao() {
   document.addEventListener("keydown", (evento) => {
     if (evento.key !== "Escape") return;
     definirMenuMobileAberto(false);
-    document.querySelectorAll(".menu__item--aberto").forEach((item) => item.classList.remove("menu__item--aberto"));
+    document
+      .querySelectorAll(".menu__item--aberto")
+      .forEach((item) => item.classList.remove("menu__item--aberto"));
   });
 
   // Dropdowns do desktop também por clique/teclado, não só por hover
@@ -39,26 +48,38 @@ function inicializarNavegacao() {
     });
   });
 
-  larguraMaximaMenuMobile.addEventListener("change", () => definirMenuMobileAberto(false));
+  larguraMaximaMenuMobile.addEventListener("change", () =>
+    definirMenuMobileAberto(false),
+  );
 
   // Cabeçalho ganha fundo sólido ao rolar a página
   function atualizarAparenciaDoCabecalho() {
     cabecalho.classList.toggle("cabecalho--rolado", window.scrollY > 40);
   }
   atualizarAparenciaDoCabecalho();
-  window.addEventListener("scroll", atualizarAparenciaDoCabecalho, { passive: true });
+  window.addEventListener("scroll", atualizarAparenciaDoCabecalho, {
+    passive: true,
+  });
 
   // Indica a secção activa no menu
   const ligacoesDoMenu = document.querySelectorAll(".menu__link");
-  const observadorDeSecoes = new IntersectionObserver((entradas) => {
-    entradas.forEach((entrada) => {
-      if (!entrada.isIntersecting) return;
-      ligacoesDoMenu.forEach((ligacao) => {
-        ligacao.classList.toggle("menu__link--ativo", ligacao.getAttribute("href") === "#" + entrada.target.id);
+  const observadorDeSecoes = new IntersectionObserver(
+    (entradas) => {
+      entradas.forEach((entrada) => {
+        if (!entrada.isIntersecting) return;
+        ligacoesDoMenu.forEach((ligacao) => {
+          ligacao.classList.toggle(
+            "menu__link--ativo",
+            ligacao.getAttribute("href") === "#" + entrada.target.id,
+          );
+        });
       });
-    });
-  }, { rootMargin: "-45% 0px -50% 0px" });
-  document.querySelectorAll("main > section[id]").forEach((secao) => observadorDeSecoes.observe(secao));
+    },
+    { rootMargin: "-45% 0px -50% 0px" },
+  );
+  document
+    .querySelectorAll("main > section[id]")
+    .forEach((secao) => observadorDeSecoes.observe(secao));
 }
 
 /* ===== Carrossel do hero (exactamente 3 slides) ===== */
@@ -76,24 +97,36 @@ function inicializarCarrosselPrincipal() {
   let reproducaoPausadaPeloVisitante = prefereMovimentoReduzido;
   let reproducaoPausadaPorInteracao = false;
 
-  const indicadoresDosSlides = Array.from(slidesDoHero).map((_, indiceDoIndicador) => {
-    const botaoIndicador = document.createElement("button");
-    botaoIndicador.className = "hero-indicador";
-    botaoIndicador.setAttribute("aria-label", "Ir para o slide " + (indiceDoIndicador + 1));
-    botaoIndicador.addEventListener("click", () => irParaSlide(indiceDoIndicador, true));
-    contentorDeIndicadores.appendChild(botaoIndicador);
-    return botaoIndicador;
-  });
+  const indicadoresDosSlides = Array.from(slidesDoHero).map(
+    (_, indiceDoIndicador) => {
+      const botaoIndicador = document.createElement("button");
+      botaoIndicador.className = "hero-indicador";
+      botaoIndicador.setAttribute(
+        "aria-label",
+        "Ir para o slide " + (indiceDoIndicador + 1),
+      );
+      botaoIndicador.addEventListener("click", () =>
+        irParaSlide(indiceDoIndicador, true),
+      );
+      contentorDeIndicadores.appendChild(botaoIndicador);
+      return botaoIndicador;
+    },
+  );
 
   function atualizarSlideAtivo() {
     slidesDoHero.forEach((slide, indiceDoSlide) => {
       const estaAtivo = indiceDoSlide === indiceSlideAtual;
       slide.classList.toggle("hero-slide--ativo", estaAtivo);
       slide.setAttribute("aria-hidden", String(!estaAtivo));
-      slide.querySelectorAll("a").forEach((ligacao) => ligacao.tabIndex = estaAtivo ? 0 : -1);
+      slide
+        .querySelectorAll("a")
+        .forEach((ligacao) => (ligacao.tabIndex = estaAtivo ? 0 : -1));
     });
     indicadoresDosSlides.forEach((indicador, indiceDoIndicador) => {
-      indicador.setAttribute("aria-current", String(indiceDoIndicador === indiceSlideAtual));
+      indicador.setAttribute(
+        "aria-current",
+        String(indiceDoIndicador === indiceSlideAtual),
+      );
     });
   }
 
@@ -103,7 +136,9 @@ function inicializarCarrosselPrincipal() {
     if (foiAcaoManual) reiniciarTrocaAutomatica();
   }
 
-  function avancarParaProximoSlide() { irParaSlide(indiceSlideAtual + 1, false); }
+  function avancarParaProximoSlide() {
+    irParaSlide(indiceSlideAtual + 1, false);
+  }
 
   function pararTrocaAutomatica() {
     clearInterval(intervaloTrocaAutomatica);
@@ -113,18 +148,34 @@ function inicializarCarrosselPrincipal() {
   function iniciarTrocaAutomatica() {
     pararTrocaAutomatica();
     if (reproducaoPausadaPeloVisitante || reproducaoPausadaPorInteracao) return;
-    intervaloTrocaAutomatica = setInterval(avancarParaProximoSlide, duracaoDoSlideEmMilissegundos);
+    intervaloTrocaAutomatica = setInterval(
+      avancarParaProximoSlide,
+      duracaoDoSlideEmMilissegundos,
+    );
   }
 
-  function reiniciarTrocaAutomatica() { iniciarTrocaAutomatica(); }
+  function reiniciarTrocaAutomatica() {
+    iniciarTrocaAutomatica();
+  }
 
   function atualizarBotaoDePausa() {
-    botaoPausarCarrossel.textContent = reproducaoPausadaPeloVisitante ? "Retomar" : "Pausar";
-    botaoPausarCarrossel.setAttribute("aria-label", reproducaoPausadaPeloVisitante ? "Retomar apresentação automática" : "Pausar apresentação automática");
+    botaoPausarCarrossel.textContent = reproducaoPausadaPeloVisitante
+      ? "Retomar"
+      : "Pausar";
+    botaoPausarCarrossel.setAttribute(
+      "aria-label",
+      reproducaoPausadaPeloVisitante
+        ? "Retomar apresentação automática"
+        : "Pausar apresentação automática",
+    );
   }
 
-  botaoSlideAnterior.addEventListener("click", () => irParaSlide(indiceSlideAtual - 1, true));
-  botaoSlideSeguinte.addEventListener("click", () => irParaSlide(indiceSlideAtual + 1, true));
+  botaoSlideAnterior.addEventListener("click", () =>
+    irParaSlide(indiceSlideAtual - 1, true),
+  );
+  botaoSlideSeguinte.addEventListener("click", () =>
+    irParaSlide(indiceSlideAtual + 1, true),
+  );
   botaoPausarCarrossel.addEventListener("click", () => {
     reproducaoPausadaPeloVisitante = !reproducaoPausadaPeloVisitante;
     atualizarBotaoDePausa();
@@ -136,14 +187,19 @@ function inicializarCarrosselPrincipal() {
     reproducaoPausadaPorInteracao = pausar;
     iniciarTrocaAutomatica();
   }
-  secaoHero.addEventListener("mouseenter", () => definirPausaPorInteracao(true));
-  secaoHero.addEventListener("mouseleave", () => definirPausaPorInteracao(false));
+  secaoHero.addEventListener("mouseenter", () =>
+    definirPausaPorInteracao(true),
+  );
+  secaoHero.addEventListener("mouseleave", () =>
+    definirPausaPorInteracao(false),
+  );
   secaoHero.addEventListener("focusin", () => definirPausaPorInteracao(true));
   secaoHero.addEventListener("focusout", () => definirPausaPorInteracao(false));
 
   // Não gasta recursos quando o separador está escondido
   document.addEventListener("visibilitychange", () => {
-    if (document.hidden) pararTrocaAutomatica(); else iniciarTrocaAutomatica();
+    if (document.hidden) pararTrocaAutomatica();
+    else iniciarTrocaAutomatica();
   });
 
   // Navegação por setas do teclado quando o foco está no hero
@@ -161,17 +217,24 @@ function inicializarCarrosselPrincipal() {
 function inicializarRevelacaoAoRolar() {
   const elementosParaRevelar = document.querySelectorAll("[data-revelar]");
   if (prefereMovimentoReduzido || !("IntersectionObserver" in window)) {
-    elementosParaRevelar.forEach((elemento) => elemento.classList.add("revelado"));
+    elementosParaRevelar.forEach((elemento) =>
+      elemento.classList.add("revelado"),
+    );
     return;
   }
-  const observadorDeRevelacao = new IntersectionObserver((entradas, observador) => {
-    entradas.forEach((entrada) => {
-      if (!entrada.isIntersecting) return;
-      entrada.target.classList.add("revelado");
-      observador.unobserve(entrada.target);
-    });
-  }, { threshold: 0.15 });
-  elementosParaRevelar.forEach((elemento) => observadorDeRevelacao.observe(elemento));
+  const observadorDeRevelacao = new IntersectionObserver(
+    (entradas, observador) => {
+      entradas.forEach((entrada) => {
+        if (!entrada.isIntersecting) return;
+        entrada.target.classList.add("revelado");
+        observador.unobserve(entrada.target);
+      });
+    },
+    { threshold: 0.15 },
+  );
+  elementosParaRevelar.forEach((elemento) =>
+    observadorDeRevelacao.observe(elemento),
+  );
 }
 
 /* ===== Formulário de contactos (sem envio real: ainda não há integração) ===== */
@@ -184,11 +247,17 @@ function inicializarFormularioDeContactos() {
     let mensagemDeErro = "";
     const valor = campo.value.trim();
     if (campo.required && !valor) mensagemDeErro = "Preencha este campo.";
-    else if (campo.type === "email" && !expressaoDeEmailValido.test(valor)) mensagemDeErro = "Introduza um e-mail válido, como nome@empresa.ao.";
-    else if (campo.name === "mensagem" && valor.length < 10) mensagemDeErro = "Escreva uma mensagem com pelo menos 10 caracteres.";
-    else if (campo.type === "tel" && valor && !/^[+\d\s()-]{7,20}$/.test(valor)) mensagemDeErro = "Introduza um número de telefone válido.";
+    else if (campo.type === "email" && !expressaoDeEmailValido.test(valor))
+      mensagemDeErro = "Introduza um e-mail válido, como nome@empresa.ao.";
+    else if (campo.name === "mensagem" && valor.length < 10)
+      mensagemDeErro = "Escreva uma mensagem com pelo menos 10 caracteres.";
+    else if (campo.type === "tel" && valor && !/^[+\d\s()-]{7,20}$/.test(valor))
+      mensagemDeErro = "Introduza um número de telefone válido.";
     const contentorDoCampo = campo.closest(".campo");
-    contentorDoCampo.classList.toggle("campo--invalido", Boolean(mensagemDeErro));
+    contentorDoCampo.classList.toggle(
+      "campo--invalido",
+      Boolean(mensagemDeErro),
+    );
     contentorDoCampo.querySelector(".campo__erro").textContent = mensagemDeErro;
     campo.setAttribute("aria-invalid", String(Boolean(mensagemDeErro)));
     return !mensagemDeErro;
@@ -200,14 +269,18 @@ function inicializarFormularioDeContactos() {
 
   formulario.addEventListener("submit", (evento) => {
     evento.preventDefault();
-    const camposValidos = Array.from(formulario.querySelectorAll("input, textarea")).map(validarCampo);
+    const camposValidos = Array.from(
+      formulario.querySelectorAll("input, textarea"),
+    ).map(validarCampo);
     if (camposValidos.includes(false)) {
-      estadoDoFormulario.textContent = "Corrija os campos assinalados antes de enviar.";
+      estadoDoFormulario.textContent =
+        "Corrija os campos assinalados antes de enviar.";
       formulario.querySelector("[aria-invalid='true']").focus();
       return;
     }
     // Não há serviço de envio ligado: nunca se mostra uma confirmação falsa.
-    estadoDoFormulario.textContent = "O envio de mensagens ainda não está activo neste website. A sua mensagem não foi enviada. Contacte-nos por e-mail ou telefone.";
+    estadoDoFormulario.textContent =
+      "O envio de mensagens ainda não está activo neste website. A sua mensagem não foi enviada. Contacte-nos por e-mail ou telefone.";
   });
 }
 
