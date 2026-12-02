@@ -1,25 +1,3 @@
-/* ===== Identidade visual ===== */
-:root {
-  --cor-verde-vtec: #42ad89;
-  --cor-verde-vtec-escuro: #2f8c6d;
-  --cor-azul-tecnologico: #174a68;
-  --cor-azul-profundo: #0e3047;
-  --cor-branco: #ffffff;
-  --cor-cinza-claro: #f5f7f8;
-  --cor-texto-principal: #172b3a;
-  --cor-texto-secundario: #4f6372;
-  --cor-linha-divisoria: #dbe3e8;
-  --largura-conteudo-maxima: 1200px;
-  --altura-cabecalho: 76px;
-  --espacamento-entre-secoes: 100px;
-  --duracao-transicao-curta: 180ms;
-  --duracao-transicao-padrao: 400ms;
-  --duracao-transicao-hero: 800ms;
-  --curva-transicao-suave: cubic-bezier(0.22, 1, 0.36, 1);
-  --raio-borda-pequeno: 8px;
-  --raio-borda-medio: 16px;
-  --raio-borda-grande: 24px;
-}
 *,
 *::before,
 *::after {

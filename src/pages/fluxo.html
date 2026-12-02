@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="pt-AO">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>V-TEC Fluxo | Vendas e atendimento pelo WhatsApp</title>
+    <meta
+      name="description"
+      content="V-TEC Fluxo: solução de vendas e atendimento automatizado através do WhatsApp, um produto da V-TEC."
+    />
+    <link rel="icon" href="../favicon/favicon.png" type="image/png" />
+    <link
+      rel="preload"
+      as="image"
+      href="../imagens/hero/publicidade-fluxo-mobile.webp"
+      media="(max-width: 600px)"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="../imagens/hero/publicidade-fluxo.webp"
+      media="(min-width: 601px)"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="../css/fluxo.css" />
+    <link rel="stylesheet" href="../css/variaveis.css" />
+  </head>
+  <body>
+    <header class="cabecalho-fluxo" id="cabecalhoFluxo">
+      <div class="cabecalho-fluxo__interior">
+        <a class="marca-fluxo" href="#topo"
+          ><img
+            src="../imagens/logo-vtec/simbolo-vtec.webp"
+            alt="Símbolo da V-TEC"
+            width="36"
+            height="36"
+          /><span>V-TEC <b>Fluxo</b></span></a
+        >
+        <button
+          class="botao-menu"
+          id="botaoMenuFluxo"
+          aria-expanded="false"
+          aria-controls="menuFluxo"
+          aria-label="Abrir menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="menu-fluxo" id="menuFluxo" aria-label="Navegação do Fluxo">
+          <a href="#como-funciona">Como funciona</a
+          ><a href="#experiencia">Experiência</a
+          ><a href="#funcionalidades">Funcionalidades</a
+          ><a href="#exemplos">Exemplos</a
+          ><a href="#perguntas-frequentes">Perguntas frequentes</a>
+          <button class="botao-fluxo botao-abrir-modal" type="button">
+            Quero testar
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="topo">
+      <section class="hero-fluxo" aria-label="Apresentação do V-TEC Fluxo">
+        <picture>
+          <source
+            media="(max-width: 600px)"
+            srcset="../imagens/hero/publicidade-fluxo-mobile.webp"
+            width="941"
+            height="1672"
+          />
+          <img
+            src="../imagens/hero/publicidade-fluxo.webp"
+            alt="Publicidade do V-TEC Fluxo: venda e atenda os seus clientes pelo WhatsApp, com catálogo interactivo, gestão de pedidos e painel de controlo"
+            width="1672"
+            height="941"
+            fetchpriority="high"
+          />
+        </picture>
+        <div class="hero-fluxo__acoes">
+          <button class="botao-fluxo botao-abrir-modal" type="button">
+            Quero testar o Fluxo
+          </button>
+          <a
+            class="botao-fluxo botao-fluxo--secundario"
+            id="ligacaoDemonstracao"
+            href="#experiencia"
+            target="_self"
+            >Experimentar demonstração</a
+          >
+        </div>
+      </section>
+
+      <section class="secao-fluxo" id="o-que-e">
+        <div class="contentor-fluxo grelha-dupla">
+          <div data-revelar>
+            <h2>
+              Mais do que responder mensagens, organiza o teu processo de
+              vendas.
+            </h2>
+            <p>
+              O V-TEC Fluxo é uma solução de vendas e atendimento automatizado
+              através do WhatsApp. Permite apresentar produtos ou menus,
+              orientar os clientes durante as compras, organizar encomendas e
+              acompanhar a operação através de um painel de gestão.
+            </p>
+            <p>
+              A proposta é tornar o atendimento e a organização dos pedidos mais
+              simples, sem separar a conversa com o cliente da gestão comercial.
+            </p>
+          </div>
+          <ol
+            class="cadeia-fluxo"
+            data-revelar
+            aria-label="Ligação entre cliente, WhatsApp, Fluxo e painel"
+          >
+            <li>Cliente</li>
+            <li>WhatsApp</li>
+            <li class="cadeia-fluxo__destaque">Fluxo</li>
+            <li>Painel do comerciante</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="secao-fluxo secao-fluxo--suave" id="como-funciona">
+        <div class="contentor-fluxo">
+          <h2 data-revelar>Do primeiro «olá» ao pedido organizado.</h2>
+          <p data-revelar>
+            O Fluxo acompanha as etapas da experiência de venda, do contacto
+            inicial ao acompanhamento da encomenda.
+            <small>Descrição do fluxo previsto, sujeita a validação.</small>
+          </p>
+          <div class="etapas">
+            <div class="etapas__lista">
+              <article class="etapa etapa--ativa" data-etapa="0">
+                <span>01</span>
+                <h3>Ligar o WhatsApp</h3>
+                <p>
+                  O comerciante indica o número que pretende utilizar e
+                  configura o canal de atendimento.
+                </p>
+              </article>
+              <article class="etapa" data-etapa="1">
+                <span>02</span>
+                <h3>Preparar o catálogo ou menu</h3>
+                <p>
+                  São organizados produtos, preços, fotografias e
+                  disponibilidade, conforme a configuração e validação do
+                  comerciante.
+                </p>
+              </article>
+              <article class="etapa" data-etapa="2">
+                <span>03</span>
+                <h3>Definir as regras</h3>
+                <p>
+                  O comerciante define horários, informações e situações
+                  tratadas automaticamente ou encaminhadas para uma pessoa.
+                </p>
+              </article>
+              <article class="etapa" data-etapa="3">
+                <span>04</span>
+                <h3>Organizar os pedidos</h3>
+                <p>
+                  O Fluxo orienta o cliente, recolhe as informações da encomenda
+                  e apresenta os pedidos de forma organizada.
+                </p>
+              </article>
+              <article class="etapa" data-etapa="4">
+                <span>05</span>
+                <h3>Acompanhar a operação</h3>
+                <p>
+                  O comerciante acompanha as encomendas, actualiza os estados e
+                  consulta informações no painel.
+                </p>
+              </article>
+            </div>
+            <div class="etapas__visual" aria-hidden="true">
+              <div class="etapas__progresso">
+                <i id="barraProgressoEtapas"></i>
+              </div>
+              <div class="visual-etapa visual-etapa--ativo">
+                <b>WhatsApp</b><span>Número do negócio ligado</span>
+              </div>
+              <div class="visual-etapa">
+                <b>Catálogo</b><span>Produto · Preço · Disponível</span>
+              </div>
+              <div class="visual-etapa">
+                <b>Regras</b><span>Horário · Informações · Passagens</span>
+              </div>
+              <div class="visual-etapa">
+                <b>Pedidos</b
+                ><span>Itens · Quantidades · Entrega ou levantamento</span>
+              </div>
+              <div class="visual-etapa">
+                <b>Painel</b
+                ><span>Pendente → Em preparação → Pronto → Concluído</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="secao-fluxo" id="experiencia">
+        <div class="contentor-fluxo">
+          <h2 data-revelar>Duas experiências, um só Fluxo.</h2>
+          <p data-revelar>
+            À esquerda, o cliente no WhatsApp. À direita, o comerciante no
+            painel. O mesmo cenário actualiza as duas interfaces.
+          </p>
+          <div class="separadores" role="tablist" id="separadoresExemplos">
+            <button role="tab" aria-selected="true" data-cenario="loja">
+              Loja
+            </button>
+            <button role="tab" aria-selected="false" data-cenario="restaurante">
+              Restaurante
+            </button>
+            <button
+              class="botao-repetir"
+              id="botaoRepetirDemonstracao"
+              type="button"
+            >
+              Repetir demonstração
+            </button>
+          </div>
+          <div class="demonstracao" id="exemplos">
+            <div class="telefone" aria-label="Conversa de WhatsApp ilustrativa">
+              <div class="telefone__topo">Minha Loja · Online</div>
+              <div
+                class="telefone__conversa"
+                id="conversaDemonstracao"
+                aria-live="polite"
+              ></div>
+            </div>
+            <div class="painel" aria-label="Painel do comerciante ilustrativo">
+              <h3>Painel do comerciante</h3>
+              <h4>Pedidos</h4>
+              <ul id="listaPedidos">
+                <li class="vazio">Sem pedidos</li>
+              </ul>
+              <h4>Passagens</h4>
+              <ul id="listaPassagens">
+                <li class="vazio">Sem passagens</li>
+              </ul>
+            </div>
+          </div>
+          <p class="nota-demonstracao">
+            Demonstração ilustrativa — dados e cenários fictícios. Não comprova
+            integrações reais de envio de mensagens.
+          </p>
+        </div>
+      </section>
+
+      <section class="secao-fluxo secao-fluxo--suave" id="passagens">
+        <div class="contentor-fluxo grelha-dupla">
+          <div data-revelar>
+            <h2>
+              A automação trata do fluxo. A tua equipa intervém quando importa.
+            </h2>
+            <p>
+              Há situações em que a decisão deve continuar nas mãos do
+              comerciante. O Fluxo permite encaminhar conversas que precisam de
+              atenção humana, mantendo o contexto do atendimento.
+            </p>
+          </div>
+          <ul class="etiquetas" data-revelar>
+            <li>Pedido de desconto</li>
+            <li>Dúvida sobre entrega</li>
+            <li>Produto não listado</li>
+            <li>Pedido de troca</li>
+            <li>Reclamação</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="secao-fluxo" id="funcionalidades">
+        <div class="contentor-fluxo">
+          <h2 data-revelar>Tudo organizado num só fluxo.</h2>
+          <p data-revelar>
+            As ferramentas para organizar o atendimento, as encomendas e o
+            acompanhamento da operação.
+          </p>
+          <div class="funcionalidades">
+            <article class="funcionalidade funcionalidade--grande" data-revelar>
+              <span>01</span>
+              <h3>Atendimento automatizado</h3>
+              <p>
+                Ajuda a orientar os clientes durante o atendimento através do
+                WhatsApp.
+              </p>
+            </article>
+            <article
+              class="funcionalidade funcionalidade--grande funcionalidade--verde"
+              data-revelar
+            >
+              <span>02</span>
+              <h3>Catálogo ou menu interactivo</h3>
+              <p>Apresenta produtos ou menus, preços e disponibilidade.</p>
+            </article>
+            <article class="funcionalidade" data-revelar>
+              <span>03</span>
+              <h3>Gestão de pedidos</h3>
+              <p>Organiza as encomendas e as respectivas informações.</p>
+            </article>
+            <article class="funcionalidade" data-revelar>
+              <span>04</span>
+              <h3>Pagamentos e acompanhamento</h3>
+              <p>
+                Apresenta instruções de pagamento e permite acompanhar o estado
+                da encomenda. A confirmação de pagamento fica a cargo do
+                comerciante.
+              </p>
+            </article>
+            <article class="funcionalidade" data-revelar>
+              <span>05</span>
+              <h3>Painel do comerciante</h3>
+              <p>
+                Centraliza pedidos, catálogo e atendimentos que precisam de
+                intervenção humana.
+              </p>
+            </article>
+            <article class="funcionalidade" data-revelar>
+              <span>06</span>
+              <h3>Resumo da operação</h3>
+              <p>
+                Apresenta uma visão geral da actividade, conforme as informações
+                disponibilizadas pelo sistema.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="secao-fluxo secao-fluxo--escura" id="convite">
+        <div class="contentor-fluxo centrado" data-revelar>
+          <h2>O teu WhatsApp pode ir além das conversas.</h2>
+          <p>
+            Descobre como o Fluxo pode ajudar a organizar o atendimento e as
+            encomendas do teu negócio.
+          </p>
+          <button class="botao-fluxo botao-abrir-modal" type="button">
+            Quero testar o Fluxo
+          </button>
+        </div>
+      </section>
+
+      <section class="secao-fluxo" id="perguntas-frequentes">
+        <div class="contentor-fluxo contentor-fluxo--estreito">
+          <h2 data-revelar>Perguntas frequentes</h2>
+          <details>
+            <summary>O que é o V-TEC Fluxo?</summary>
+            <p>
+              Uma solução de vendas e atendimento automatizado através do
+              WhatsApp, com painel de gestão para o comerciante.
+            </p>
+          </details>
+          <details>
+            <summary>Como funciona o atendimento pelo WhatsApp?</summary>
+            <p>
+              O cliente inicia a conversa e o assistente apresenta produtos ou
+              menus, recolhe a encomenda e encaminha para uma pessoa as
+              situações que o exijam.
+            </p>
+          </details>
+          <details>
+            <summary>O comerciante consegue gerir os pedidos?</summary>
+            <p>
+              Sim. Os pedidos são organizados no painel e o comerciante
+              acompanha e actualiza os seus estados.
+            </p>
+          </details>
+          <details>
+            <summary>O que são Passagens?</summary>
+            <p>
+              São conversas encaminhadas para atendimento humano, como pedidos
+              de desconto, trocas, reclamações ou dúvidas sobre entregas.
+            </p>
+          </details>
+          <details>
+            <summary>É possível apresentar produtos e menus?</summary>
+            <p>
+              Sim, com nomes, preços, fotografias e disponibilidade, conforme a
+              configuração do comerciante.
+            </p>
+          </details>
+          <details>
+            <summary>Como funciona o acompanhamento das encomendas?</summary>
+            <p>
+              Os estados previstos são Pendente, Em preparação, Pronto e
+              Concluído. Os detalhes de comunicação das alterações devem ser
+              esclarecidos pela equipa V-TEC.
+            </p>
+          </details>
+          <details>
+            <summary>Como posso solicitar um teste?</summary>
+            <p>
+              Clica em «Quero testar o Fluxo» e preenche o formulário. As
+              condições do teste devem ser confirmadas pela equipa V-TEC.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="rodape-fluxo">
+      <div class="contentor-fluxo">
+        <p>
+          <strong>Fluxo é um produto da V-TEC.</strong> A V-TEC é uma startup
+          tecnológica dedicada ao desenvolvimento e comercialização de soluções
+          digitais próprias.
+        </p>
+        <p><a href="/index.html">Voltar ao website da V-TEC</a></p>
+        <p class="rodape-fluxo__legal">
+          O WhatsApp é uma marca da Meta. A Fluxo não é afiliada, patrocinada
+          nem aprovada pela Meta.
+        </p>
+      </div>
+    </footer>
+
+    <dialog
+      class="modal-teste"
+      id="modalTeste"
+      aria-labelledby="tituloModalTeste"
+    >
+      <form id="formularioTeste" novalidate>
+        <button
+          class="modal-teste__fechar"
+          type="button"
+          id="botaoFecharModal"
+          aria-label="Fechar"
+        >
+          &times;
+        </button>
+        <h2 id="tituloModalTeste">Quero testar o Fluxo</h2>
+        <p class="modal-teste__oferta" id="textoOfertaTeste">
+          Proposta provisória de teste gratuito de 1 mês, sujeita a confirmação.
+        </p>
+        <div class="campo-fluxo">
+          <label for="testeNome">Nome completo</label
+          ><input
+            id="testeNome"
+            name="nome"
+            required
+            autocomplete="name"
+          /><span class="erro-campo"></span>
+        </div>
+        <div class="campo-fluxo">
+          <label for="testeWhatsapp">WhatsApp do negócio</label
+          ><input
+            id="testeWhatsapp"
+            name="whatsapp"
+            type="tel"
+            required
+            autocomplete="tel"
+          /><span class="erro-campo"></span>
+        </div>
+        <div class="campo-fluxo">
+          <label for="testeNegocio">Nome do negócio</label
+          ><input id="testeNegocio" name="negocio" required /><span
+            class="erro-campo"
+          ></span>
+        </div>
+        <div class="campo-fluxo">
+          <label for="testeTipo">Tipo de negócio</label
+          ><select id="testeTipo" name="tipo" required>
+            <option value="">Seleccione</option>
+            <option>Loja de vendas diversas</option>
+            <option>Restaurante ou fast-food</option>
+            <option>Outro</option></select
+          ><span class="erro-campo"></span>
+        </div>
+        <div class="campo-fluxo">
+          <label for="testeZona">Zona ou cidade</label
+          ><input id="testeZona" name="zona" required /><span
+            class="erro-campo"
+          ></span>
+        </div>
+        <label class="campo-autorizacao"
+          ><input type="checkbox" name="autorizacao" required /> Autorizo o
+          contacto da equipa V-TEC.</label
+        ><span class="erro-campo"></span>
+        <button class="botao-fluxo" type="submit">Enviar pedido</button>
+        <p class="estado-modal" id="estadoModal" role="status"></p>
+      </form>
+    </dialog>
+    <script src="../js/fluxo.js" defer></script>
+  </body>
+</html>
