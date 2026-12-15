@@ -878,13 +878,20 @@ p {
   }
 }
 
-/* Slide 3 no telemóvel: publicidade vertical dedicada, preenchendo o hero sem faixas vazias */
+/* ===== Slide 3 (publicidade do Fluxo) ===== */
 .hero-slide__ligacao picture {
   display: contents;
 }
+
+/* Todas as imagens ocupam o hero inteiro, como nos outros slides */
+.hero-slide--fluxo .hero-slide__fundo {
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Telemóvel (até 600px): enquadramento mais à esquerda e controlos mais baixos */
 @media (max-width: 600px) {
   .hero-slide--fluxo .hero-slide__fundo {
-    object-fit: cover;
     object-position: 25% center;
   }
   .hero-slide--fluxo .hero-controles {
@@ -892,7 +899,16 @@ p {
   }
 }
 
-/* ===== Actualização de conteúdo (orientações do CEO) ===== */
+/* Zoom suave do slide 3 em todas as larguras */
+.hero-slide.hero-slide--fluxo .hero-slide__fundo {
+  transform: scale(1.04);
+  transition: transform 7s linear;
+}
+.hero-slide.hero-slide--fluxo.hero-slide--ativo .hero-slide__fundo {
+  transform: scale(1);
+}
+
+/* ===== Actualização de conteúdo  ===== */
 .conteudo-hero__titulo--longo {
   font-size: clamp(1.8rem, 4.8vw, 3.4rem);
   max-width: 24ch;
@@ -960,5 +976,47 @@ p {
   .solucao-slide {
     grid-template-columns: 1fr;
     gap: 28px;
+  }
+
+  .solucao-slide > div {
+    display: contents; /* h3, p e botão passam a ser itens da grelha */
+  }
+  .solucao-slide .solucao-slide__categoria {
+    order: 1;
+  }
+  .solucao-slide__imagem {
+    order: 2;
+  }
+  .solucao-slide p {
+    order: 3;
+  }
+  .solucao-slide .botao-principal {
+    order: 4;
+    justify-self: start; /* evita o botão esticar na largura toda */
+  }
+}
+
+/* ===== Entrada alternada dos cartões em ecrãs pequenos ===== */
+@media (max-width: 960px) {
+  .secao {
+    overflow-x: clip;
+  } /* evita scroll horizontal durante a animação */
+
+  [data-revelar][data-direcao="esquerda"] {
+    transform: translateX(-56px);
+  }
+  [data-revelar][data-direcao="direita"] {
+    transform: translateX(56px);
+  }
+
+  /* estado final: tem de vencer as regras acima */
+  [data-revelar][data-direcao].revelado {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-revelar][data-direcao] {
+    transform: none;
   }
 }
