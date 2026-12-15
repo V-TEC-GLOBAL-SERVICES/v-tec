@@ -159,20 +159,34 @@
             class="hero-slide__ligacao"
             href="src/pages/fluxo.html"
             aria-label="Conhecer o V-TEC Fluxo"
-            ><picture
-              ><source
+          >
+            <picture>
+              <!-- até 600px: telemóvel (vertical) -->
+              <source
                 media="(max-width: 600px)"
                 srcset="src/imagens/hero/publicidade-fluxo-mobile.webp"
                 width="941"
-                height="1672" />
+                height="1672"
+              />
+              <!-- 601px a 1024px: tablet (3:4) -->
+              <source
+                media="(max-width: 1024px)"
+                srcset="src/imagens/hero/publicidade-fluxo-tablet.webp"
+                width="1086"
+                height="1448"
+              />
+              <!-- acima de 1024px: desktop (horizontal) -->
               <img
                 class="hero-slide__fundo"
                 src="src/imagens/hero/publicidade-fluxo.webp"
                 alt="Publicidade do V-TEC Fluxo: venda e atenda os seus clientes pelo WhatsApp"
                 width="1672"
                 height="941"
-                decoding="async" /></picture
-          ></a>
+                decoding="async"
+              />
+            </picture>
+            ></a
+          >
         </article>
 
         <div class="hero-controles">
@@ -239,7 +253,6 @@
               />
               <div>
                 <p class="solucao-slide__categoria">Automação</p>
-                <h3>V-TEC Fluxo</h3>
                 <p>
                   A Fluxo é uma plataforma de automação de fluxos de trabalho
                   que ajuda empresas e comerciantes a automatizarem o seu
