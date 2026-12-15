@@ -284,8 +284,23 @@ function inicializarFormularioDeContactos() {
   });
 }
 
+/* Em ecrãs pequenos, alterna a direcção de entrada dos cartões em cada secção */
+function definirDirecaoDasAnimacoes() {
+  const ecraPequeno = window.matchMedia("(max-width: 960px)");
+  if (!ecraPequeno.matches) return;
+  document.querySelectorAll("main section").forEach((secao) => {
+    const cartoes = Array.from(secao.querySelectorAll("[data-revelar]")).filter(
+      (elemento) => !elemento.matches("h1, h2, h3, p"),
+    ); // títulos e textos soltos entram de baixo
+    cartoes.forEach((cartao, posicao) => {
+      cartao.dataset.direcao = posicao % 2 === 0 ? "esquerda" : "direita";
+    });
+  });
+}
+
 document.getElementById("anoAtual").textContent = new Date().getFullYear();
 inicializarNavegacao();
 inicializarCarrosselPrincipal();
+definirDirecaoDasAnimacoes();
 inicializarRevelacaoAoRolar();
 inicializarFormularioDeContactos();
