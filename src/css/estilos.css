@@ -600,6 +600,64 @@ p {
   font-size: 0.85rem;
 }
 
+/* ===== Páginas legais ===== */
+.pagina-legal__topo {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--cor-linha-divisoria);
+  background: #fff;
+}
+.pagina-legal__marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--cor-azul-tecnologico);
+  text-decoration: none;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+.pagina-legal__marca img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+.pagina-legal__principal {
+  padding-block: 56px 80px;
+}
+.pagina-legal__conteudo {
+  width: min(100% - 48px, 860px);
+  margin-inline: auto;
+}
+.pagina-legal__conteudo h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+.pagina-legal__conteudo h2 {
+  margin-top: 2rem;
+  font-size: 1.35rem;
+}
+.pagina-legal__conteudo li {
+  margin-bottom: 0.5rem;
+}
+.pagina-legal__actualizacao {
+  color: var(--cor-texto-secundario);
+}
+.pagina-legal__aviso {
+  margin-block: 24px 32px;
+  padding: 18px 20px;
+  border-left: 4px solid var(--cor-verde-vtec);
+  border-radius: var(--raio-borda-pequeno);
+  background: var(--cor-cinza-claro);
+}
+.pagina-legal__navegacao {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 40px;
+}
+.pagina-legal__navegacao a {
+  color: var(--cor-azul-tecnologico);
+  font-weight: 600;
+}
+
 /* ===== Animações ===== */
 @keyframes entrada-cabecalho {
   from {
