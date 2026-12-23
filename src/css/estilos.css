@@ -562,6 +562,27 @@ p {
 .formulario__estado:empty {
   margin: 0;
 }
+/* Ecrãs grandes: título à esquerda, formulário à direita */
+@media (min-width: 961px) {
+  .secao-contactos .contentor {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 560px);
+    gap: 72px;
+    align-items: center;
+  }
+  .contactos__cabecalho {
+    text-align: left;
+    margin-bottom: 0;
+  }
+  .contactos__cabecalho .secao__titulo {
+    font-size: clamp(2.8rem, 4.8vw, 4rem);
+  }
+  .contactos__cabecalho p {
+    margin-inline: 0;
+    max-width: 44ch;
+    font-size: 1.2rem;
+  }
+}
 
 /* ===== Rodapé ===== */
 .rodape {
