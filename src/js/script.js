@@ -213,9 +213,10 @@ function inicializarCarrosselPrincipal() {
   iniciarTrocaAutomatica();
 }
 
-/* ===== Revelação ao rolar (uma única vez por elemento) ===== */
+/* ===== Revelação ao rolar: no máximo duas vezes por elemento (descer e subir) ===== */
 function inicializarRevelacaoAoRolar() {
   const elementosParaRevelar = document.querySelectorAll("[data-revelar]");
+  const maximoDeAnimacoes = 2;
   if (prefereMovimentoReduzido || !("IntersectionObserver" in window)) {
     elementosParaRevelar.forEach((elemento) =>
       elemento.classList.add("revelado"),
@@ -223,14 +224,29 @@ function inicializarRevelacaoAoRolar() {
     return;
   }
   const observadorDeRevelacao = new IntersectionObserver(
-    (entradas, observador) => {
+    (entradas) => {
       entradas.forEach((entrada) => {
-        if (!entrada.isIntersecting) return;
-        entrada.target.classList.add("revelado");
-        observador.unobserve(entrada.target);
+        const elemento = entrada.target;
+        const vezesAnimado = Number(elemento.dataset.vezesAnimado || 0);
+        if (entrada.intersectionRatio >= 0.15) {
+          if (
+            !elemento.classList.contains("revelado") &&
+            vezesAnimado < maximoDeAnimacoes
+          ) {
+            elemento.classList.add("revelado");
+            elemento.dataset.vezesAnimado = vezesAnimado + 1;
+          }
+        } else if (
+          entrada.intersectionRatio === 0 &&
+          entrada.boundingClientRect.top < 0 &&
+          vezesAnimado < maximoDeAnimacoes
+        ) {
+          // Saiu pelo topo: repõe o estado inicial uma única vez, para animar ao subir
+          elemento.classList.remove("revelado");
+        }
       });
     },
-    { threshold: 0.15 },
+    { threshold: [0, 0.15] },
   );
   elementosParaRevelar.forEach((elemento) =>
     observadorDeRevelacao.observe(elemento),
